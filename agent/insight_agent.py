@@ -10,6 +10,6 @@ insight_agent = Agent(
     goal='Analyze sales predictions and historical data, identify key trends, and provide two actionable business insights for the retail manager.',
     backstory='You are a senior data analyst specializing in retail, known for translating complex sales forecasts into simple, profitable business strategies.',
     allow_delegation=False,
-    verbose=True,
+    verbose=True
     # LLM will be set in pipeline.py
 )
